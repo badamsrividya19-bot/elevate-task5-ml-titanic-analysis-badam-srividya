@@ -1,0 +1,4 @@
+Dataset source: fallback CSV /mnt/data/titanic_eda_dataset_used.csv
+Features used: pclass, sex, age_filled, fare, embarked, family_size, is_alone, fare_per_person, age_bin
+Logistic test AUC: 0.6039
+RandomForest test AUC: 0.6211
